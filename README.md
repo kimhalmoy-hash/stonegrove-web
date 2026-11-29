@@ -15,6 +15,7 @@ Spill i nettleseren: lagring skjer i denne nettleseren (`localStorage`). Ingen r
 - **E** — bag and crafting
 - **F** — call or land a mount
 - **Q** — ability while flying
+- **H** or **?** — show controls
 - Fullscreen button or **F11**
 
-A short overlay (Norwegian or English, based on the browser language) appears the first time you play.
+A short overlay (Norwegian or English, based on the browser language) appears the first time you play, and again the first time you fly.
